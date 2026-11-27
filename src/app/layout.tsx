@@ -1,32 +1,16 @@
 import type { Metadata } from "next";
-import { Wix_Madefor_Display } from "next/font/google";
+import { IBM_Plex_Mono, Inter_Tight } from "next/font/google";
 import "./globals.css";
-import { Suspense } from "react";
-import Loading from "@/components/ui/loading";
-import SmoothScrolling from "@/components/ui/smooth-scroll";
 
-const wixMadeForDisplay = Wix_Madefor_Display({ subsets: ["latin"] });
+const inter = Inter_Tight({ subsets: ["latin"], variable: "--font-display", display: "swap" });
+const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-mono", display: "swap" });
 
 export const metadata: Metadata = {
-    title: "Muhammad Fadel Akbar | Backend Developer",
-    description: "Muhannad Fadel Akbar's web portfolio",
-    icons: {
-        icon: "/images/logo.png",
-    },
+  title: "Muhammad Fadel Akbar | Backend Developer",
+  description: "Muhammad Fadel Akbar's portfolio. Backend development, reliable systems, databases, and scalable architecture.",
+  icons: { icon: "/images/logo.png" },
 };
 
-export default function RootLayout({
-    children,
-}: Readonly<{
-    children: React.ReactNode;
-}>) {
-    return (
-        <html lang="en" className="dark">
-            <body className={wixMadeForDisplay.className}>
-                <Suspense fallback={<Loading />}>
-                    <SmoothScrolling>{children}</SmoothScrolling>
-                </Suspense>
-            </body>
-        </html>
-    );
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  return <html lang="en"><body className={`${inter.variable} ${mono.variable}`}>{children}</body></html>;
 }

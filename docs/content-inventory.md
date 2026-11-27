@@ -1,0 +1,19 @@
+# Original portfolio content inventory
+
+Audited before redesign on 2026-11-27. Source of truth: `src/app` and `src/components/ui` on the original branch.
+
+- Framework: Next.js 14 App Router, React 18, TypeScript, Tailwind CSS. One route: `/`. Section anchors: `#home`, `#about`, `#projects`, `#technologies`, `#contact`, `#footer`.
+- Identity: Muhammad Fadel Akbar, backend developer; Baubau, Indonesia. Original hero: “Hi, I'm Muhammad Fadel Akbar. A back-end developer, who craft digital experiences.”
+- Biography, paragraph 1: “Hello! My name is Muhammad Fadel Akbar, and I am a backend developer. I specialize in building and managing the behind-the-scenes systems, ensuring that servers, databases, and applications run smoothly and efficiently. With expertise in developing reliable backend solutions, I play a key role in creating strong foundations for high-performing web applications.”
+- Biography, paragraph 2: “I'm passionate about designing scalable, secure, and efficient system architectures, and I continuously learn new technologies to enhance my ability to solve backend development challenges. Outside of work, I enjoy exploring new tools and frameworks to stay at the forefront of technological advancements.”
+- About portrait: `/images/Fadel.jpeg`. Other original hero/profile imagery: `/images/AboutFadel.png`, `/images/profile.jpeg`, `/images/about.jpeg`.
+- Projects, original order and media: Helvi (`/images/Helvi.jpg`, https://github.com/xGfrost/projectAF.git); Annect (`/images/Annect.jpg`, https://annect.vercel.app/); Flexica (`/images/diflex.png`, https://flexica.vercel.app/); SIAGA (`/images/siaga.png`, https://siaga.bedaind.com/); Legal Text Analyzer (`/images/legal.png`, https://judge-sentiment-analysis.vercel.app/); BPBD (`/images/BPBD.png`, https://bpbd.baubaukota.go.id/); PUSH (Platform for Upholding Socio-cultural Heritage) (`/images/PUSH.png`, https://push-indonesia.vercel.app/). Exact descriptions and technology arrays are preserved in `src/lib/project-data.ts`.
+- Listed skills: HTML, CSS, JavaScript, TailwindCSS, Node.js, React, Next.js, Typescript, PHP, Laravel, MySQL, Nest.js. Project technology labels add Express.js, RESTAPI, Mysql, PostgreSQL, MYSQL, Leaflet.js, Prisma ORM, Clerk, Midtrans, UploadThing.
+- Contact copy: “Let's drink a coffee!” and “I'm currently looking for new opportunities. If you have any questions or would like to work together, feel free to get in touch.”
+- Contact and social destinations: https://www.linkedin.com/in/muhfadelakbar, https://github.com/xGfrost, mailto:fadelakbar528@gmail.com, https://www.tiktok.com/@fadelakbar5?lang=id-ID.
+- Footer: “Coded in Visual Studio Code by Muhammad Fadel Akbar.”; “Built with Next.js, TailwindCSS, Aceternity UI, and Shadcn UI.”; “Deployed with Vercel.”; “Template by Rivaldo Tandoko.”; “© 2024 Muhammad Fadel Akbar -- Baubau, Indonesia”. Footer's original GitHub and template URLs have doubled `https://`; redesign may repair them while preserving destinations.
+- Metadata: title “Muhammad Fadel Akbar | Backend Developer”, description “Muhannad Fadel Akbar's web portfolio” (spelling corrected in redesign), favicon `/images/logo.png`.
+- Functionality: section anchor navigation, animated page loader with artificial 2.8 second delay, smooth scrolling via Lenis, animated project links, external social and project links. No forms, downloadable CV, APIs, backend integration, project detail routes, experience, education, certifications, achievements, or project videos found in the repository.
+- Unused image files remain in `public/images` and are not evidence of additional named projects.
+
+The named `VANTE_REFERENCE.md` is not in this repository or `C:/PORTO`. The full published reference was read at https://uidiscovery.com/motionsites/vante-ribbon-hero (a mirror of the MotionSites entry).

@@ -1,48 +1,26 @@
-# Personal Portfolio Built with Next.js, Typescript and TailwindCSS
+# Muhammad Fadel Akbar — Backend Developer
 
-This is a personal portfolio project built using Next.js, TypeScript, Tailwind CSS, Shadcn UI, Aeternity UI, React AOS, and Framer Motion.
+A cinematic, single-page portfolio built with Next.js 14, React 18, TypeScript, Three.js 0.170, Framer Motion, Tailwind CSS, and ReUI Scrollspy.
 
-## Features
-
--   **Interactive Animations**: Experience smooth and engaging animations throughout the website, powered by React AOS and Framer Motion.
--   **Responsive Design**: Enjoy a seamless browsing experience across various devices and screen sizes, thanks to the responsive design built with Tailwind CSS.
--   **Project Showcase**: Discover a curated selection of my most notable projects, each with its own detailed description, images, and links to live demos or GitHub repositories.
--   **Skills and Expertise**: Learn about my technical skills and areas of expertise, including programming languages, frameworks, and tools.
-
-## Technologies Used
-
--   Next.js
--   TypeScript
--   Tailwind CSS
--   Aceternity UI
--   Shadcn UI
--   React AOS
--   Framer Motion
-
-## Getting Started
-
-To run the project locally, follow these steps:
-
-1.  Clone the repository:
+## Run locally
 
 ```bash
-git clone https://github.com/rtrivaldo/portfoliov2.git
-```
-
-2. Navigate to the project directory:
-
-```bash
-cd portfoliov2
-```
-
-3. Install dependencies:
-
-```bash
-npm install
-```
-
-4. Start the development server:
-
-```bash
+npm ci
 npm run dev
 ```
+
+Open http://localhost:3000. For a production preview, run `npm run build` and `npm run start`.
+
+## Checks
+
+```bash
+npm run lint
+npx tsc --noEmit
+npm run build
+```
+
+The browser check in `tests/portfolio_check.py` uses Python Playwright and expects the production server at `http://127.0.0.1:3159`. Pass another base URL as its first argument to test another port.
+
+The original content audit is in `docs/content-inventory.md`. Source project images remain in `public/images`; smaller WebP encodings for the ribbon and archive are in `public/previews`. The ribbon animation follows the [Video Ribbon — Vante Scroll Portfolio Hero reference](https://uidiscovery.com/motionsites/vante-ribbon-hero). The named `VANTE_REFERENCE.md` was absent from this repository.
+
+The WebGL canvas is supplemental. Reduced-motion and WebGL failure modes display a static hero, and all projects remain linked in HTML below it.

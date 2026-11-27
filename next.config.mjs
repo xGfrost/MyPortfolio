@@ -1,9 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-    images: {
-        unoptimized: true,
-        domains: ["api.microlink.io"],
-    },
+    // Local WebP previews are already encoded and sized for display.
+    images: { unoptimized: true },
 };
 
 export default nextConfig;

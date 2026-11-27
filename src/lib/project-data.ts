@@ -1,20 +1,13 @@
-import { HoverEffect } from "./card-hover-effect";
+export type Project = {
+    title: string;
+    description: string;
+    link: string;
+    tech: string[];
+    url: string;
+    video?: string;
+};
 
-export default function ProjectsSection() {
-    return (
-        <div className="mt-20 md:mt-40 max-w-screen-xl px-6 md:px-10 mx-auto" id="projects">
-            <h1 className="text-3xl md:text-4xl text-center font-semibold tracking-wide underline underline-offset-8 decoration-cyan-400" data-aos="fade">
-                Projects
-            </h1>
-
-            <div className="mt-10 flex flex-col lg:flex-row gap-10 lg:gap-20" data-aos="fade-up">
-                <HoverEffect items={projects} />
-            </div>
-        </div>
-    );
-}
-
-export const projects = [
+export const projects: Project[] = [
     {
         title: "Helvi",
         description: "Healthy Environment for Sustainable Smart City",
@@ -65,3 +58,7 @@ export const projects = [
         url: "/images/PUSH.png",
     },
 ];
+
+// Optimized encodings of the original screenshots in public/images.
+export const previewFor = (project: { url: string }) =>
+  project.url.replace("/images/", "/previews/").replace(/\.[^.]+$/, ".webp");
