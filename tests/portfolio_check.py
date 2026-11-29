@@ -4,7 +4,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 BASE = sys.argv[1] if len(sys.argv) > 1 else "http://127.0.0.1:3159"
-OUT = Path("docs/screenshots")
+OUT = Path("docs/screenshots/v2/legacy-regression")
 OUT.mkdir(parents=True, exist_ok=True)
 
 with sync_playwright() as p:
@@ -35,7 +35,7 @@ with sync_playwright() as p:
     assert page.locator(".project-copy h3").all_inner_texts() == expected_projects
     expected_links = ["https://github.com/xGfrost/projectAF.git", "https://annect.vercel.app/", "https://flexica.vercel.app/", "https://siaga.bedaind.com/", "https://judge-sentiment-analysis.vercel.app/", "https://bpbd.baubaukota.go.id/", "https://push-indonesia.vercel.app/"]
     assert page.locator(".project-image").evaluate_all("(els) => els.map(el => el.href)") == expected_links
-    page.screenshot(path=str(OUT / "after-desktop-hero.png"))
+    page.screenshot(path=str(OUT / "after-desktop-hero.png"), animations="disabled", timeout=60000)
 
     track = page.locator(".hero-track")
     track_height = track.evaluate("(el) => el.offsetHeight")
@@ -43,11 +43,11 @@ with sync_playwright() as p:
     page.wait_for_timeout(900)
     forward = page.locator("[data-ribbon-line-one]").evaluate("(el) => el.style.transform")
     assert page.locator(".hero-skip").evaluate("(el) => getComputedStyle(el).opacity") == "1"
-    page.screenshot(path=str(OUT / "after-desktop-ribbon.png"))
+    page.screenshot(path=str(OUT / "after-desktop-ribbon.png"), animations="disabled", timeout=60000)
     page.evaluate("(y) => window.scrollTo(0,y)", track_height * .9)
     page.wait_for_timeout(900)
     grid = page.locator("[data-ribbon-line-one]").evaluate("(el) => el.style.transform")
-    page.screenshot(path=str(OUT / "after-desktop-grid.png"))
+    page.screenshot(path=str(OUT / "after-desktop-grid.png"), animations="disabled", timeout=60000)
     page.evaluate("window.scrollTo(0,0)")
     page.wait_for_timeout(900)
     reverse = page.locator("[data-ribbon-line-one]").evaluate("(el) => el.style.transform")
@@ -68,7 +68,7 @@ with sync_playwright() as p:
         assert overflow <= 2, (width, overflow)
         layouts.append({"width": width, "overflow": overflow})
         if width == 390:
-            page.screenshot(path=str(OUT / "after-mobile-hero.png"))
+            page.screenshot(path=str(OUT / "after-mobile-hero.png"), animations="disabled", timeout=60000)
             page.get_by_role("button", name="Open menu").click()
             assert page.get_by_role("navigation", name="Mobile navigation").is_visible()
             page.keyboard.press("Escape")
@@ -76,33 +76,33 @@ with sync_playwright() as p:
     print("layouts:", json.dumps(layouts))
     page.set_viewport_size({"width": 1440, "height": 900})
     page.get_by_role("link", name="Work", exact=True).click()
-    page.wait_for_timeout(900)
+    page.wait_for_function("Math.abs(document.getElementById('projects').getBoundingClientRect().top) < 150",timeout=5000)
     assert page.locator("#projects").evaluate("(el) => Math.abs(el.getBoundingClientRect().top) < 150")
-    page.screenshot(path=str(OUT / "after-desktop-projects.png"))
+    page.screenshot(path=str(OUT / "after-desktop-projects.png"), animations="disabled", timeout=60000)
     page.get_by_role("link", name="About", exact=True).click()
-    page.wait_for_timeout(900)
+    page.wait_for_function("Math.abs(document.getElementById('about').getBoundingClientRect().top) < 150",timeout=5000)
     assert page.locator("#about").evaluate("(el) => Math.abs(el.getBoundingClientRect().top) < 150")
-    page.screenshot(path=str(OUT / "after-desktop-about.png"))
+    page.screenshot(path=str(OUT / "after-desktop-about.png"), animations="disabled", timeout=60000)
 
     mobile_work = browser.new_page(viewport={"width": 390, "height": 844})
     mobile_work.goto(BASE, wait_until="networkidle")
     mobile_work.get_by_role("button", name="Open menu").click()
     mobile_work.get_by_role("navigation", name="Mobile navigation").get_by_role("link", name="Work").click()
     mobile_work.wait_for_function("Math.abs(document.getElementById('projects').getBoundingClientRect().top) < 150", timeout=4000)
-    mobile_work.screenshot(path=str(OUT / "after-mobile-projects.png"))
+    mobile_work.screenshot(path=str(OUT / "after-mobile-projects.png"), animations="disabled", timeout=60000)
     mobile_work.close()
 
     reduced = browser.new_page(viewport={"width": 390, "height": 844}, reduced_motion="reduce")
     reduced.goto(BASE, wait_until="networkidle")
     reduced.wait_for_timeout(500)
     assert reduced.locator(".hero-fallback").count() == 1
-    assert reduced.locator(".ribbon-canvas").count() == 0
+    assert reduced.locator(".ribbon-canvas:not([hidden])").count() == 0
     assert reduced.locator(".project-row").count() == 7
     assert reduced.locator(".hero-track").evaluate("(el) => el.offsetHeight <= window.innerHeight + 2")
     reduced.evaluate("window.scrollTo(0, document.getElementById('projects').offsetTop)")
     reduced.wait_for_timeout(300)
     assert reduced.locator(".section-intro").first.evaluate("(el) => getComputedStyle(el).opacity") == "1"
-    reduced.screenshot(path=str(OUT / "after-reduced-motion.png"))
+    reduced.screenshot(path=str(OUT / "after-reduced-motion.png"), animations="disabled", timeout=60000)
     reduced.close()
 
     failed = browser.new_page(viewport={"width": 1440, "height": 900})

@@ -1,0 +1,32 @@
+[
+  {
+    "engine": "chromium",
+    "minOpacitySum": 0.9999997700000001,
+    "samples": 18,
+    "reducedSelection": "pass"
+  },
+  {
+    "engine": "chrome",
+    "minOpacitySum": 0.9999995523999999,
+    "samples": 20,
+    "reducedSelection": "pass"
+  },
+  {
+    "engine": "msedge",
+    "minOpacitySum": 0.9999996769999999,
+    "samples": 9,
+    "reducedSelection": "pass"
+  },
+  {
+    "engine": "firefox",
+    "minOpacitySum": 0.99999987,
+    "samples": 35,
+    "reducedSelection": "pass"
+  },
+  {
+    "engine": "webkit",
+    "minOpacitySum": 1,
+    "samples": 10,
+    "reducedSelection": "pass"
+  }
+]

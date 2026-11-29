@@ -1,0 +1,38 @@
+[
+  {
+    "engine": "chrome",
+    "version": "158.0.8127.88",
+    "desktopWebGL": true,
+    "errors": [],
+    "touchDocumentationTab": "pass",
+    "touchDPR2": "pass",
+    "noJS": "pass"
+  },
+  {
+    "engine": "msedge",
+    "version": "158.0.4370.45",
+    "desktopWebGL": true,
+    "errors": [],
+    "touchDocumentationTab": "pass",
+    "touchDPR2": "pass",
+    "noJS": "pass"
+  },
+  {
+    "engine": "firefox",
+    "version": "159.0",
+    "desktopWebGL": true,
+    "errors": [],
+    "touchDocumentationTab": "pass",
+    "touchDPR2": "pass",
+    "noJS": "pass"
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "desktopWebGL": true,
+    "errors": [],
+    "touchDocumentationTab": "pass",
+    "touchDPR2": "pass",
+    "noJS": "pass"
+  }
+]

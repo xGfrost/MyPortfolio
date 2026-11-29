@@ -3,12 +3,12 @@
 @tailwind utilities;
 
 :root {
-  --background: #0a0a0b;
-  --surface: #141416;
-  --surface-elevated: #1b1b1e;
+  --background: #08090b;
+  --surface: #111419;
+  --surface-elevated: #181c23;
   --foreground: #f4f1ea;
-  --foreground-secondary: #a4a29d;
-  --foreground-muted: #68686f;
+  --foreground-secondary: #a4a8b0;
+  --foreground-muted: #9299a5;
   --border: rgba(244, 241, 234, .14);
   --accent: #b9d9ff;
   --ease: cubic-bezier(.22, 1, .36, 1);
@@ -106,11 +106,10 @@ button { font: inherit; }
 .about-layout { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(35px, 8vw, 150px); padding-top: clamp(60px, 8vw, 130px); }
 .about-title h2 { font-size: clamp(45px, 6.4vw, 116px); }
 .about-portrait { position: relative; width: 70%; aspect-ratio: 1.2; margin-top: clamp(35px, 4vw, 65px); overflow: hidden; background: var(--surface); }
-.about-portrait img { object-fit: cover; object-position: center bottom; filter: grayscale(1); }
+.about-portrait img { object-fit: cover; object-position: center bottom; }
 .about-copy { align-self: center; padding-top: 80px; }
 .eyebrow { color: var(--accent); font-size: 10px; letter-spacing: .09em; }
-.about-copy p { max-width: 620px; margin: 32px 0 0; color: var(--foreground-secondary); font-size: clamp(17px, 1.5vw, 24px); line-height: 1.55; letter-spacing: -.01em; }
-.about-copy p:first-of-type { color: var(--foreground); }
+.about-copy p { max-width: 620px; margin: 32px 0 0; color: #e8e8e8; opacity: 1; font-size: clamp(17px, 1.5vw, 24px); line-height: 1.55; letter-spacing: -.01em; }
 .skills-section { border-top: 1px solid var(--border); }
 .skills-directory { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(35px, 8vw, 140px); }
 .skill-row { display: grid; grid-template-columns: 38px 1fr 22px; align-items: baseline; gap: 15px; padding: 25px 0; border-top: 1px solid var(--border); transition: color .2s, padding-left .3s var(--ease); }

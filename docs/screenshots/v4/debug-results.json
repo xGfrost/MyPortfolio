@@ -1,0 +1,210 @@
+[
+  {
+    "id": "projects-heading",
+    "bad": [],
+    "events": [
+      {
+        "t": 0.10000000149011612,
+        "sum": 1,
+        "phrase": "WORK.",
+        "hidden": false,
+        "running": "true",
+        "y": 276.679931640625,
+        "scrollY": 8191,
+        "count": 2,
+        "states": [
+          {
+            "text": "",
+            "opacity": "0",
+            "visibility": "hidden",
+            "transform": "matrix(0.985, 0, 0, 0.985, 0, -118.371)"
+          },
+          {
+            "text": "WORK.",
+            "opacity": "1",
+            "visibility": "visible",
+            "transform": "none"
+          }
+        ]
+      },
+      {
+        "t": 1987.300000000745,
+        "sum": 1,
+        "phrase": "PROJECTS.",
+        "hidden": false,
+        "running": "true",
+        "y": 240.359375,
+        "scrollY": 8193,
+        "count": 2,
+        "states": [
+          {
+            "text": "WORK.",
+            "opacity": "0",
+            "visibility": "hidden",
+            "transform": "matrix(0.985, 0, 0, 0.985, 0, -118.371)"
+          },
+          {
+            "text": "PROJECTS.",
+            "opacity": "1",
+            "visibility": "visible",
+            "transform": "none"
+          }
+        ]
+      },
+      {
+        "t": 5187.800000000745,
+        "sum": 1,
+        "phrase": "SOLUTIONS.",
+        "hidden": false,
+        "running": "true",
+        "y": 240.359375,
+        "scrollY": 8193,
+        "count": 2,
+        "states": [
+          {
+            "text": "PROJECTS.",
+            "opacity": "0",
+            "visibility": "hidden",
+            "transform": "matrix(0.985, 0, 0, 0.985, 0, -118.371)"
+          },
+          {
+            "text": "SOLUTIONS.",
+            "opacity": "1",
+            "visibility": "visible",
+            "transform": "none"
+          }
+        ]
+      },
+      {
+        "t": 8388.400000002235,
+        "sum": 1,
+        "phrase": "SYSTEMS.",
+        "hidden": false,
+        "running": "true",
+        "y": 240.359375,
+        "scrollY": 8193,
+        "count": 2,
+        "states": [
+          {
+            "text": "SOLUTIONS.",
+            "opacity": "0",
+            "visibility": "hidden",
+            "transform": "matrix(0.985, 0, 0, 0.985, 0, -118.371)"
+          },
+          {
+            "text": "SYSTEMS.",
+            "opacity": "1",
+            "visibility": "visible",
+            "transform": "none"
+          }
+        ]
+      }
+    ],
+    "min": 0.999999,
+    "consoleErrors": []
+  },
+  {
+    "id": "contact-heading",
+    "bad": [],
+    "events": [
+      {
+        "t": 0.10000000149011612,
+        "sum": 1,
+        "phrase": "RELIABLE.",
+        "hidden": false,
+        "running": "false",
+        "y": 511.61328125,
+        "scrollY": 17172,
+        "count": 2,
+        "states": [
+          {
+            "text": "",
+            "opacity": "0",
+            "visibility": "hidden",
+            "transform": "matrix(1, 0, 0, 1, 0, -131.988)"
+          },
+          {
+            "text": "RELIABLE.",
+            "opacity": "1",
+            "visibility": "visible",
+            "transform": "none"
+          }
+        ]
+      },
+      {
+        "t": 2501.39999999851,
+        "sum": 1,
+        "phrase": "SCALABLE.",
+        "hidden": false,
+        "running": "true",
+        "y": 379.625,
+        "scrollY": 17172,
+        "count": 2,
+        "states": [
+          {
+            "text": "RELIABLE.",
+            "opacity": "0",
+            "visibility": "hidden",
+            "transform": "matrix(1, 0, 0, 1, 0, -131.988)"
+          },
+          {
+            "text": "SCALABLE.",
+            "opacity": "1",
+            "visibility": "visible",
+            "transform": "none"
+          }
+        ]
+      },
+      {
+        "t": 5702,
+        "sum": 1,
+        "phrase": "SECURE.",
+        "hidden": false,
+        "running": "true",
+        "y": 379.625,
+        "scrollY": 17172,
+        "count": 2,
+        "states": [
+          {
+            "text": "SCALABLE.",
+            "opacity": "0",
+            "visibility": "hidden",
+            "transform": "matrix(1, 0, 0, 1, 0, -131.988)"
+          },
+          {
+            "text": "SECURE.",
+            "opacity": "1",
+            "visibility": "visible",
+            "transform": "none"
+          }
+        ]
+      },
+      {
+        "t": 8902.60000000149,
+        "sum": 1,
+        "phrase": "MEANINGFUL.",
+        "hidden": false,
+        "running": "true",
+        "y": 379.625,
+        "scrollY": 17172,
+        "count": 2,
+        "states": [
+          {
+            "text": "SECURE.",
+            "opacity": "0",
+            "visibility": "hidden",
+            "transform": "matrix(1, 0, 0, 1, 0, -131.988)"
+          },
+          {
+            "text": "MEANINGFUL.",
+            "opacity": "1",
+            "visibility": "visible",
+            "transform": "none"
+          }
+        ]
+      }
+    ],
+    "min": 0.999999,
+    "consoleErrors": []
+  }
+]

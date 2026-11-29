@@ -1,0 +1,187 @@
+{
+  "pageErrors": [],
+  "consoleErrors": [],
+  "badResponses": [],
+  "headings": {
+    "projects": {
+      "variant": "focus",
+      "inFlight": [
+        {
+          "transform": "matrix(1, 0, 0, 1, -29.7958, 0)",
+          "x": -29.7958,
+          "opacity": "0.499904"
+        },
+        {
+          "transform": "matrix(1, 0, 0, 1, 0, 118.371)",
+          "x": 0,
+          "opacity": "0.3"
+        }
+      ],
+      "settled": [
+        {
+          "transform": "none",
+          "opacity": "1"
+        },
+        {
+          "transform": "none",
+          "opacity": "1"
+        }
+      ]
+    },
+    "about": {
+      "variant": "opposite",
+      "inFlight": [
+        {
+          "transform": "matrix(1, 0, 0, 1, -273.383, 0)",
+          "x": -273.383,
+          "opacity": "0.466356"
+        },
+        {
+          "transform": "matrix(1, 0, 0, 1, 416.741, 0)",
+          "x": 416.741,
+          "opacity": "0.2"
+        }
+      ],
+      "settled": [
+        {
+          "transform": "none",
+          "opacity": "1"
+        },
+        {
+          "transform": "none",
+          "opacity": "1"
+        }
+      ]
+    },
+    "technologies": {
+      "variant": "words",
+      "inFlight": [
+        {
+          "transform": "matrix(1, 0, 0, 1, -2.80026, 71.6385)",
+          "x": -2.80026,
+          "opacity": "0.336951"
+        },
+        {
+          "transform": "matrix(1, 0, 0, 1, -3, 76.7484)",
+          "x": -3,
+          "opacity": "0.3"
+        },
+        {
+          "transform": "matrix(1, 0, 0, 1, 0, 76.7484)",
+          "x": 0,
+          "opacity": "0.3"
+        }
+      ],
+      "settled": [
+        {
+          "transform": "none",
+          "opacity": "1"
+        },
+        {
+          "transform": "none",
+          "opacity": "1"
+        },
+        {
+          "transform": "none",
+          "opacity": "1"
+        }
+      ]
+    },
+    "contact": {
+      "variant": "cascade",
+      "inFlight": [
+        {
+          "transform": "matrix(1, 0, 0, 1, 0, 130.736)",
+          "x": 0,
+          "opacity": "0.306481"
+        },
+        {
+          "transform": "matrix(1, 0, 0, 1, -91.7284, 31.4258)",
+          "x": -91.7284,
+          "opacity": "0.3"
+        },
+        {
+          "transform": "matrix(1, 0, 0, 1, 0, 131.988)",
+          "x": 0,
+          "opacity": "0.3"
+        }
+      ],
+      "settled": [
+        {
+          "transform": "none",
+          "opacity": "1"
+        },
+        {
+          "transform": "none",
+          "opacity": "1"
+        },
+        {
+          "transform": "none",
+          "opacity": "1"
+        }
+      ]
+    }
+  },
+  "viewports": [
+    {
+      "width": 360,
+      "height": 800,
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overflow": 0
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "overflow": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "overflow": 0
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "overflow": 0
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "overflow": 0
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "overflow": 0
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "overflow": 0
+    }
+  ],
+  "biographyFinalColors": [
+    "#e8e8e8",
+    "#e8e8e8"
+  ],
+  "documentationPopups": 12,
+  "vitals": {
+    "lcp": 4876,
+    "cls": 0,
+    "maxEventDuration": 120,
+    "longTasks": [
+      61,
+      357,
+      59
+    ]
+  }
+}

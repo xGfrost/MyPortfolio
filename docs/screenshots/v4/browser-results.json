@@ -1,0 +1,77 @@
+[
+  {
+    "browser": "chrome",
+    "version": "158.0.8127.88",
+    "headed": false,
+    "dimensions": {
+      "inner": 1366,
+      "scroll": 1366,
+      "client": 1366
+    },
+    "rotationWhileStationary": "pass",
+    "pause": "pass",
+    "liveReducedMotion": "pass",
+    "consoleErrors": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "edge",
+    "version": "158.0.4370.45",
+    "headed": false,
+    "dimensions": {
+      "inner": 1366,
+      "scroll": 1366,
+      "client": 1366
+    },
+    "rotationWhileStationary": "pass",
+    "pause": "pass",
+    "liveReducedMotion": "pass",
+    "consoleErrors": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "version": "159.0",
+    "headed": false,
+    "dimensions": {
+      "inner": 1366,
+      "scroll": 1366,
+      "client": 1366
+    },
+    "rotationWhileStationary": "pass",
+    "pause": "pass",
+    "liveReducedMotion": "pass",
+    "consoleErrors": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "webkit",
+    "version": "27.2",
+    "headed": false,
+    "dimensions": {
+      "inner": 1366,
+      "scroll": 1366,
+      "client": 1366
+    },
+    "rotationWhileStationary": "pass",
+    "pause": "pass",
+    "liveReducedMotion": "pass",
+    "consoleErrors": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "edge-headed",
+    "version": "158.0.4370.45",
+    "headed": true,
+    "dimensions": {
+      "inner": 1366,
+      "scroll": 1351,
+      "client": 1351
+    },
+    "rotationWhileStationary": "pass",
+    "pause": "pass",
+    "liveReducedMotion": "pass",
+    "consoleErrors": [],
+    "pageErrors": []
+  }
+]

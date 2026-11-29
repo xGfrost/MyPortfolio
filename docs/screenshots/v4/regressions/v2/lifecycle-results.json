@@ -1,0 +1,5 @@
+{
+  "runtimeReducedMotionChanges": "pass",
+  "contextLoss": "pass: safe static fallback",
+  "failedTexture": "pass: ribbon placeholder and project links survive"
+}

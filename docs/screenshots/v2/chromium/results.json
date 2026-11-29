@@ -1,0 +1,96 @@
+{
+  "browser": "chromium",
+  "errors": [],
+  "console": [],
+  "requests": [],
+  "viewports": [
+    {
+      "width": 360,
+      "height": 800,
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overflow": 0
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "overflow": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "overflow": 0
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "overflow": 0
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "overflow": 0
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "overflow": 0
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "overflow": 0
+    }
+  ],
+  "hero": [
+    {
+      "progress": 0,
+      "transform": "translate3d(-50vw, 34vh, 0px)"
+    },
+    {
+      "progress": 0.18,
+      "transform": "translate3d(-4.62466vw, 0vh, 0px)"
+    },
+    {
+      "progress": 0.32,
+      "transform": "translate3d(31.505vw, 0vh, 0px)"
+    },
+    {
+      "progress": 0.5,
+      "transform": "translate3d(77.2388vw, 0vh, 0px)"
+    },
+    {
+      "progress": 0.7,
+      "transform": "translate3d(100vw, 0vh, 0px)"
+    },
+    {
+      "progress": 0.9,
+      "transform": "translate3d(100vw, 0vh, 0px)"
+    },
+    {
+      "progress": 1,
+      "transform": "translate3d(100vw, 0vh, 0px)"
+    },
+    {
+      "progress": 0.4,
+      "transform": "translate3d(57.3272vw, 0vh, 0px)"
+    },
+    {
+      "progress": 0,
+      "transform": "translate3d(-47.7613vw, 27.1602vh, 0px)"
+    }
+  ],
+  "vitals": {
+    "lcp": 448,
+    "cls": 0.004593219521604939,
+    "maxEventDuration": 344
+  }
+}

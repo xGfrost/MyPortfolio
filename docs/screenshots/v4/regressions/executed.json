@@ -1,0 +1,14 @@
+[
+  {
+    "script": "portfolio_v3_check.py",
+    "status": "passed"
+  },
+  {
+    "script": "v3_focus_check.py",
+    "status": "passed"
+  },
+  {
+    "script": "v3_interaction_check.py",
+    "status": "passed"
+  }
+]

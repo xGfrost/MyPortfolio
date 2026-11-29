@@ -1,0 +1,26 @@
+{
+  "conditions": "Chrome default graphics; localhost production; 1440x900 DPR1; three sequential fresh contexts; no CPU/network throttle; shared machine",
+  "runs": [
+    {
+      "lcp": 756,
+      "cls": 0,
+      "maxEventDuration": 80,
+      "longTasks": [
+        300,
+        50
+      ]
+    },
+    {
+      "lcp": 140,
+      "cls": 0.006898726851851852,
+      "maxEventDuration": 16,
+      "longTasks": []
+    },
+    {
+      "lcp": 140,
+      "cls": 0.006898726851851852,
+      "maxEventDuration": 16,
+      "longTasks": []
+    }
+  ]
+}

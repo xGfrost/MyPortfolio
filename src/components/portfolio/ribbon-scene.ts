@@ -104,11 +104,12 @@ export function mountRibbonScene({ track, stage, canvas, onFailure }: MountOptio
     tanH = Math.tan(camera.fov * Math.PI / 360);
     cols = asp < .9 ? 2 : 3; rows = asp < .9 ? 3 : 2;
     grids = cards.map((_, i) => {
-      const vh = 2 * GZ * tanH, vw = vh * asp, gw = vw * (cols === 3 ? .74 : .88), gap = gw * .017;
+      const vh = 2 * GZ * tanH, vw = vh * asp, gw = Math.min(vw * (cols === 3 ? .74 : .92), cols === 2 ? vh * .92 : Infinity), gap = gw * (cols === 2 ? .025 : .017);
       const cw = (gw - gap * (cols - 1)) / cols, ch = cw / (CARD_W / CARD_H), gh = ch * rows + gap * 1.6 * (rows - 1);
       const c = i % cols, r = Math.floor(i / cols);
-      return { x: -gw / 2 + cw / 2 + c * (cw + gap), y: gh / 2 - ch / 2 - r * (ch + gap * 1.6), w: cw, h: ch, vw, vh, c, r };
+      return { x: -gw / 2 + cw / 2 + c * (cw + gap), y: gh / 2 - ch / 2 - r * (ch + gap * 1.6) - (cols === 2 ? vh * .05 : 0), w: cw, h: ch, vw, vh, c, r };
     });
+    readScroll();
   };
   const poseGrid = (card: Card, q: number) => {
     const g = grids[card.i], pos = card.geo.attributes.position as THREE.BufferAttribute;
@@ -130,7 +131,8 @@ export function mountRibbonScene({ track, stage, canvas, onFailure }: MountOptio
   const rule = stage.querySelector<HTMLElement>("[data-ribbon-rule]")!;
   const name = stage.querySelector<HTMLElement>("[data-ribbon-name]")!;
   let target = 0, p = 0, frame = 0, visible = true, disposed = false, mediaLoaded = false;
-  const readScroll = () => { target = clamp((window.scrollY - track.offsetTop) / (track.offsetHeight - window.innerHeight)); };
+  // The mobile browser toolbar can make innerHeight differ from the svh stage.
+  const readScroll = () => { target = clamp(-track.getBoundingClientRect().top / Math.max(1, track.offsetHeight - stage.clientHeight)); };
   const render = () => {
     const rise = 1 - out(span(p, 0, .12)), run = mix(-50, 100, span(p, 0, .58));
     lineOne.style.transform = `translate3d(${run}vw,${rise * 34}vh,0)`;

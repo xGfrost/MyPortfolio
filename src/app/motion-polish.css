@@ -1,0 +1,54 @@
+/* V3 retains V2 composition; these rules only refine motion and interaction. */
+:root { --motion-cinematic: cubic-bezier(.22, 1, .36, 1); --motion-interaction: 280ms; }
+.kinetic-heading { --opposite-left: -65%; --opposite-right: 65%; }
+.kinetic-heading .heading-mask { overflow: clip; }
+.heading-drift, .kinetic-line, .heading-word-line { display: block; }
+.word-mask { display: inline-block; overflow: clip; vertical-align: top; padding-bottom: .08em; margin-bottom: -.08em; }
+.heading-word { display: inline-block; }
+.scroll-reading-text { color: #e8e8e8; opacity: 1; }
+.reading-phrase { opacity: 1; }
+.project-intro-copy { max-width: 245px; margin-bottom: 5px; }
+.project-intro-copy p { margin: 0; color: var(--foreground-secondary); font-size: 15px; line-height: 1.5; }
+.project-image-surface { position: absolute; inset: 0; transform-origin: center; }
+.project-image-surface img { transition: none; }
+.project-image:hover .project-image-surface img { transform: none; }
+.project-title-phrase { display: inline-block; max-width: 100%; vertical-align: top; }
+.project-details { position: relative; }
+.technology-stage { background: none; }
+.technology-light { position: absolute; inset: 0; opacity: .085; mask-image: radial-gradient(ellipse at center, #000, transparent 68%); -webkit-mask-image: radial-gradient(ellipse at center, #000, transparent 68%); pointer-events: none; }
+.featured-logo-backplate { position: absolute; inset: 0; margin: auto; width: 185px; height: 185px; background: #0b1016; }
+.featured-logo { background: none; }
+.featured-caption { min-height: 74px; }
+.featured-caption > span, .tech-coordinate > span { display: inline-block; }
+.tech-coordinate { font-variant-numeric: tabular-nums; min-width: 64px; }
+.technology-cell { position: relative; min-width: 0; border-top: 1px solid var(--border); }
+.technology-cell:nth-child(odd) { border-right: 1px solid var(--border); }
+.technology-matrix .skill-row { min-height: 112px; height: 100%; padding: 18px 48px 18px 12px; border: 0; }
+.technology-matrix .skill-row:nth-child(odd) { border-right: 0; }
+.technology-matrix .skill-row[data-selected="true"] { background: #b9d9ff09; color: var(--accent); }
+.technology-arrow { position: absolute; right: 15px; top: 18px; color: var(--foreground-secondary); transition: transform var(--motion-interaction) var(--motion-cinematic), color var(--motion-interaction); }
+.skill-row:hover .technology-arrow, .skill-row:focus-visible .technology-arrow { transform: translate(3px,-3px); color: var(--accent); }
+.technology-preview { position: absolute; right: 4px; bottom: 3px; width: 44px; min-height: 44px; padding: 0; border: 0; background: transparent; color: var(--foreground-secondary); font-size: 8px; cursor: pointer; transition: color var(--motion-interaction); }
+.technology-preview:hover, .technology-preview[aria-pressed="true"] { color: var(--accent); }
+.technology-preview:focus-visible { outline-offset: -3px; }
+.technology-instruction span { line-height: 1.9; }
+.contact-email::before { content: ''; position: absolute; bottom: -1px; left: 0; width: 100%; height: 1px; background: var(--foreground-secondary); transform: scaleX(var(--email-entrance, 1)); transform-origin: left; }
+.copy-feedback { min-height: 16px; }
+.copy-feedback > span { display: inline-block; }
+.site-footer { border-top: 0; }
+.footer-closing-rule { position: absolute; top: 0; left: clamp(18px, 4.5vw, 88px); right: clamp(18px, 4.5vw, 88px); height: 1px; background: var(--border); transform-origin: left; }
+@media (max-width: 760px) {
+  .kinetic-heading { --opposite-left: -32%; --opposite-right: 32%; }
+  .focus-line { filter: none !important; }
+  .project-intro-copy { margin-top: 28px; }
+  .featured-logo-backplate { width: 145px; height: 145px; }
+  .technology-matrix .skill-row { padding: 14px 44px 14px 10px; }
+  .technology-arrow { right: 12px; top: 14px; }
+  .technology-preview { right: 1px; }
+  .skill-name { font-size: 15px; overflow-wrap: anywhere; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .kinetic-line, .heading-word, .heading-drift, .project-title-phrase, .project-details { transform: none !important; opacity: 1 !important; filter: none !important; }
+  .reading-phrase { color: #e8e8e8 !important; }
+  .technology-light { transition: none; }
+}

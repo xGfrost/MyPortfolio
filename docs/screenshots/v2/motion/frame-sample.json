@@ -1,0 +1,12 @@
+[
+  {
+    "browser": "installed Chrome, default graphics settings",
+    "viewport": "1366x768 DPR 1",
+    "frameIntervalsMs": {
+      "frames": 907,
+      "p50": 4.199999999999818,
+      "p95": 12.400000000000546,
+      "duration": 5002.89999999851
+    }
+  }
+]

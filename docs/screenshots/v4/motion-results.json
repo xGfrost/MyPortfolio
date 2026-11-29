@@ -1,0 +1,1208 @@
+{
+  "cycles": {
+    "projects-heading": {
+      "events": [
+        {
+          "t": 0.08,
+          "phrase": "PROJECTS."
+        },
+        {
+          "t": 0.94,
+          "phrase": "SOLUTIONS."
+        },
+        {
+          "t": 4.44,
+          "phrase": "SYSTEMS."
+        },
+        {
+          "t": 7.33,
+          "phrase": "WORK."
+        },
+        {
+          "t": 10.77,
+          "phrase": "PROJECTS."
+        },
+        {
+          "t": 13.72,
+          "phrase": "SOLUTIONS."
+        },
+        {
+          "t": 17.22,
+          "phrase": "SYSTEMS."
+        },
+        {
+          "t": 20.39,
+          "phrase": "WORK."
+        },
+        {
+          "t": 23.39,
+          "phrase": "PROJECTS."
+        },
+        {
+          "t": 26.77,
+          "phrase": "SOLUTIONS."
+        },
+        {
+          "t": 29.91,
+          "phrase": "SYSTEMS."
+        },
+        {
+          "t": 32.97,
+          "phrase": "WORK."
+        }
+      ],
+      "metrics": {
+        "samples": 5734,
+        "minOpacity": 0.999999,
+        "minWidth": 673.171875,
+        "maxWidth": 673.171875,
+        "minHeight": 225.46875,
+        "maxHeight": 225.46875,
+        "cls": 0
+      },
+      "stationaryScrollY": 8191
+    },
+    "about-heading": {
+      "events": [
+        {
+          "t": 0.16,
+          "phrase": "THE CODE."
+        },
+        {
+          "t": 1.75,
+          "phrase": "THE LOGIC."
+        },
+        {
+          "t": 5.06,
+          "phrase": "THE PROCESS."
+        },
+        {
+          "t": 8.31,
+          "phrase": "THE SYSTEMS."
+        },
+        {
+          "t": 11.64,
+          "phrase": "THE CODE."
+        },
+        {
+          "t": 14.66,
+          "phrase": "THE LOGIC."
+        },
+        {
+          "t": 18.14,
+          "phrase": "THE PROCESS."
+        },
+        {
+          "t": 21.03,
+          "phrase": "THE SYSTEMS."
+        },
+        {
+          "t": 24.45,
+          "phrase": "THE CODE."
+        },
+        {
+          "t": 27.77,
+          "phrase": "THE LOGIC."
+        },
+        {
+          "t": 30.88,
+          "phrase": "THE PROCESS."
+        }
+      ],
+      "metrics": {
+        "samples": 5979,
+        "minOpacity": 0.999999,
+        "minWidth": 641.140625,
+        "maxWidth": 641.140625,
+        "minHeight": 154.59375,
+        "maxHeight": 154.59375,
+        "cls": 0
+      },
+      "stationaryScrollY": 14866
+    },
+    "skills-heading": {
+      "events": [
+        {
+          "t": 0.22,
+          "phrase": "THE TRADE."
+        },
+        {
+          "t": 0.67,
+          "phrase": "THE STACK."
+        },
+        {
+          "t": 4.16,
+          "phrase": "THE CRAFT."
+        },
+        {
+          "t": 7.05,
+          "phrase": "THE SYSTEM."
+        },
+        {
+          "t": 10.11,
+          "phrase": "THE TRADE."
+        },
+        {
+          "t": 13.45,
+          "phrase": "THE STACK."
+        },
+        {
+          "t": 16.53,
+          "phrase": "THE CRAFT."
+        },
+        {
+          "t": 20.12,
+          "phrase": "THE SYSTEM."
+        },
+        {
+          "t": 23.09,
+          "phrase": "THE TRADE."
+        },
+        {
+          "t": 26.47,
+          "phrase": "THE STACK."
+        },
+        {
+          "t": 29.62,
+          "phrase": "THE CRAFT."
+        },
+        {
+          "t": 32.69,
+          "phrase": "THE SYSTEM."
+        }
+      ],
+      "metrics": {
+        "samples": 5919,
+        "minOpacity": 0.999999,
+        "minWidth": 544.3125,
+        "maxWidth": 544.3125,
+        "minHeight": 152.40625,
+        "maxHeight": 152.40625,
+        "cls": 0
+      },
+      "stationaryScrollY": 15962
+    },
+    "contact-heading": {
+      "events": [
+        {
+          "t": 0.3,
+          "phrase": "RELIABLE."
+        },
+        {
+          "t": 2.64,
+          "phrase": "SCALABLE."
+        },
+        {
+          "t": 5.72,
+          "phrase": "SECURE."
+        },
+        {
+          "t": 8.88,
+          "phrase": "MEANINGFUL."
+        },
+        {
+          "t": 12.2,
+          "phrase": "RELIABLE."
+        },
+        {
+          "t": 15.27,
+          "phrase": "SCALABLE."
+        },
+        {
+          "t": 18.3,
+          "phrase": "SECURE."
+        },
+        {
+          "t": 21.74,
+          "phrase": "MEANINGFUL."
+        },
+        {
+          "t": 24.64,
+          "phrase": "RELIABLE."
+        },
+        {
+          "t": 27.95,
+          "phrase": "SCALABLE."
+        },
+        {
+          "t": 31.05,
+          "phrase": "SECURE."
+        }
+      ],
+      "metrics": {
+        "samples": 5894,
+        "minOpacity": 0.999999,
+        "minWidth": 1310.40625,
+        "maxWidth": 1310.40625,
+        "minHeight": 387.46875,
+        "maxHeight": 387.46875,
+        "cls": 0
+      },
+      "stationaryScrollY": 17171
+    }
+  },
+  "responsive": [
+    {
+      "width": 360,
+      "overflow": 0,
+      "slots": [
+        {
+          "id": "projects-heading",
+          "width": 281.40625,
+          "height": 57.75,
+          "right": 299.40625,
+          "parentRight": 342,
+          "phrases": [
+            {
+              "text": "WORK.",
+              "width": 281.40625
+            },
+            {
+              "text": "PROJECTS.",
+              "width": 281.40625
+            },
+            {
+              "text": "SOLUTIONS.",
+              "width": 281.40625
+            },
+            {
+              "text": "SYSTEMS.",
+              "width": 281.40625
+            }
+          ]
+        },
+        {
+          "id": "about-heading",
+          "width": 251.890625,
+          "height": 46,
+          "right": 269.890625,
+          "parentRight": 342,
+          "phrases": [
+            {
+              "text": "THE SYSTEMS.",
+              "width": 251.890625
+            },
+            {
+              "text": "THE CODE.",
+              "width": 251.890625
+            },
+            {
+              "text": "THE LOGIC.",
+              "width": 251.890625
+            },
+            {
+              "text": "THE PROCESS.",
+              "width": 251.890625
+            }
+          ]
+        },
+        {
+          "id": "skills-heading",
+          "width": 244,
+          "height": 49.234375,
+          "right": 262,
+          "parentRight": 342,
+          "phrases": [
+            {
+              "text": "THE TRADE.",
+              "width": 244
+            },
+            {
+              "text": "THE STACK.",
+              "width": 244
+            },
+            {
+              "text": "THE CRAFT.",
+              "width": 244
+            },
+            {
+              "text": "THE SYSTEM.",
+              "width": 244
+            }
+          ]
+        },
+        {
+          "id": "contact-heading",
+          "width": 261.96875,
+          "height": 54.734375,
+          "right": 279.96875,
+          "parentRight": 342,
+          "phrases": [
+            {
+              "text": "RELIABLE.",
+              "width": 261.96875
+            },
+            {
+              "text": "SCALABLE.",
+              "width": 261.96875
+            },
+            {
+              "text": "SECURE.",
+              "width": 261.96875
+            },
+            {
+              "text": "MEANINGFUL.",
+              "width": 261.96875
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "overflow": 0,
+      "slots": [
+        {
+          "id": "projects-heading",
+          "width": 285.171875,
+          "height": 58.390625,
+          "right": 303.171875,
+          "parentRight": 372,
+          "phrases": [
+            {
+              "text": "WORK.",
+              "width": 285.171875
+            },
+            {
+              "text": "PROJECTS.",
+              "width": 285.171875
+            },
+            {
+              "text": "SOLUTIONS.",
+              "width": 285.171875
+            },
+            {
+              "text": "SYSTEMS.",
+              "width": 285.171875
+            }
+          ]
+        },
+        {
+          "id": "about-heading",
+          "width": 254.984375,
+          "height": 47.125,
+          "right": 272.984375,
+          "parentRight": 372,
+          "phrases": [
+            {
+              "text": "THE SYSTEMS.",
+              "width": 254.984375
+            },
+            {
+              "text": "THE CODE.",
+              "width": 254.984375
+            },
+            {
+              "text": "THE LOGIC.",
+              "width": 254.984375
+            },
+            {
+              "text": "THE PROCESS.",
+              "width": 254.984375
+            }
+          ]
+        },
+        {
+          "id": "skills-heading",
+          "width": 267.421875,
+          "height": 53.328125,
+          "right": 285.421875,
+          "parentRight": 372,
+          "phrases": [
+            {
+              "text": "THE TRADE.",
+              "width": 267.421875
+            },
+            {
+              "text": "THE STACK.",
+              "width": 267.421875
+            },
+            {
+              "text": "THE CRAFT.",
+              "width": 267.421875
+            },
+            {
+              "text": "THE SYSTEM.",
+              "width": 267.421875
+            }
+          ]
+        },
+        {
+          "id": "contact-heading",
+          "width": 283.96875,
+          "height": 59.296875,
+          "right": 301.96875,
+          "parentRight": 372,
+          "phrases": [
+            {
+              "text": "RELIABLE.",
+              "width": 283.96875
+            },
+            {
+              "text": "SCALABLE.",
+              "width": 283.96875
+            },
+            {
+              "text": "SECURE.",
+              "width": 283.96875
+            },
+            {
+              "text": "MEANINGFUL.",
+              "width": 283.96875
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "width": 430,
+      "overflow": 0,
+      "slots": [
+        {
+          "id": "projects-heading",
+          "width": 309.921875,
+          "height": 64.40625,
+          "right": 329.265625,
+          "parentRight": 410.65625,
+          "phrases": [
+            {
+              "text": "WORK.",
+              "width": 309.921875
+            },
+            {
+              "text": "PROJECTS.",
+              "width": 309.921875
+            },
+            {
+              "text": "SOLUTIONS.",
+              "width": 309.921875
+            },
+            {
+              "text": "SYSTEMS.",
+              "width": 309.921875
+            }
+          ]
+        },
+        {
+          "id": "about-heading",
+          "width": 286.1875,
+          "height": 51.96875,
+          "right": 305.53125,
+          "parentRight": 410.65625,
+          "phrases": [
+            {
+              "text": "THE SYSTEMS.",
+              "width": 286.1875
+            },
+            {
+              "text": "THE CODE.",
+              "width": 286.1875
+            },
+            {
+              "text": "THE LOGIC.",
+              "width": 286.1875
+            },
+            {
+              "text": "THE PROCESS.",
+              "width": 286.1875
+            }
+          ]
+        },
+        {
+          "id": "skills-heading",
+          "width": 295.296875,
+          "height": 58.796875,
+          "right": 314.640625,
+          "parentRight": 410.65625,
+          "phrases": [
+            {
+              "text": "THE TRADE.",
+              "width": 295.296875
+            },
+            {
+              "text": "THE STACK.",
+              "width": 295.296875
+            },
+            {
+              "text": "THE CRAFT.",
+              "width": 295.296875
+            },
+            {
+              "text": "THE SYSTEM.",
+              "width": 295.296875
+            }
+          ]
+        },
+        {
+          "id": "contact-heading",
+          "width": 311.96875,
+          "height": 65.390625,
+          "right": 331.3125,
+          "parentRight": 410.65625,
+          "phrases": [
+            {
+              "text": "RELIABLE.",
+              "width": 311.96875
+            },
+            {
+              "text": "SCALABLE.",
+              "width": 311.96875
+            },
+            {
+              "text": "SECURE.",
+              "width": 311.96875
+            },
+            {
+              "text": "MEANINGFUL.",
+              "width": 311.96875
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "overflow": 0,
+      "slots": [
+        {
+          "id": "projects-heading",
+          "width": 357.359375,
+          "height": 73.921875,
+          "right": 391.90625,
+          "parentRight": 391.90625,
+          "phrases": [
+            {
+              "text": "WORK.",
+              "width": 357.359375
+            },
+            {
+              "text": "PROJECTS.",
+              "width": 357.359375
+            },
+            {
+              "text": "SOLUTIONS.",
+              "width": 357.359375
+            },
+            {
+              "text": "SYSTEMS.",
+              "width": 357.359375
+            }
+          ]
+        },
+        {
+          "id": "about-heading",
+          "width": 265.953125,
+          "height": 48.453125,
+          "right": 310.5,
+          "parentRight": 376.5,
+          "phrases": [
+            {
+              "text": "THE SYSTEMS.",
+              "width": 265.953125
+            },
+            {
+              "text": "THE CODE.",
+              "width": 265.953125
+            },
+            {
+              "text": "THE LOGIC.",
+              "width": 265.953125
+            },
+            {
+              "text": "THE PROCESS.",
+              "width": 265.953125
+            }
+          ]
+        },
+        {
+          "id": "skills-heading",
+          "width": 258.765625,
+          "height": 52.421875,
+          "right": 293.3125,
+          "parentRight": 333.296875,
+          "phrases": [
+            {
+              "text": "THE TRADE.",
+              "width": 258.765625
+            },
+            {
+              "text": "THE STACK.",
+              "width": 258.765625
+            },
+            {
+              "text": "THE CRAFT.",
+              "width": 258.765625
+            },
+            {
+              "text": "THE SYSTEM.",
+              "width": 258.765625
+            }
+          ]
+        },
+        {
+          "id": "contact-heading",
+          "width": 383.78125,
+          "height": 80.84375,
+          "right": 418.328125,
+          "parentRight": 733.453125,
+          "phrases": [
+            {
+              "text": "RELIABLE.",
+              "width": 383.78125
+            },
+            {
+              "text": "SCALABLE.",
+              "width": 383.78125
+            },
+            {
+              "text": "SECURE.",
+              "width": 383.78125
+            },
+            {
+              "text": "MEANINGFUL.",
+              "width": 383.78125
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "overflow": 0,
+      "slots": [
+        {
+          "id": "projects-heading",
+          "width": 476.140625,
+          "height": 98.578125,
+          "right": 522.21875,
+          "parentRight": 522.21875,
+          "phrases": [
+            {
+              "text": "WORK.",
+              "width": 476.140625
+            },
+            {
+              "text": "PROJECTS.",
+              "width": 476.140625
+            },
+            {
+              "text": "SOLUTIONS.",
+              "width": 476.140625
+            },
+            {
+              "text": "SYSTEMS.",
+              "width": 476.140625
+            }
+          ]
+        },
+        {
+          "id": "about-heading",
+          "width": 350.265625,
+          "height": 64.625,
+          "right": 396.34375,
+          "parentRight": 502,
+          "phrases": [
+            {
+              "text": "THE SYSTEMS.",
+              "width": 350.265625
+            },
+            {
+              "text": "THE CODE.",
+              "width": 350.265625
+            },
+            {
+              "text": "THE LOGIC.",
+              "width": 350.265625
+            },
+            {
+              "text": "THE PROCESS.",
+              "width": 350.265625
+            }
+          ]
+        },
+        {
+          "id": "skills-heading",
+          "width": 312.671875,
+          "height": 63.015625,
+          "right": 358.75,
+          "parentRight": 433.140625,
+          "phrases": [
+            {
+              "text": "THE TRADE.",
+              "width": 312.671875
+            },
+            {
+              "text": "THE STACK.",
+              "width": 312.671875
+            },
+            {
+              "text": "THE CRAFT.",
+              "width": 312.671875
+            },
+            {
+              "text": "THE SYSTEM.",
+              "width": 312.671875
+            }
+          ]
+        },
+        {
+          "id": "contact-heading",
+          "width": 513.046875,
+          "height": 107.796875,
+          "right": 559.125,
+          "parentRight": 977.921875,
+          "phrases": [
+            {
+              "text": "RELIABLE.",
+              "width": 513.046875
+            },
+            {
+              "text": "SCALABLE.",
+              "width": 513.046875
+            },
+            {
+              "text": "SECURE.",
+              "width": 513.046875
+            },
+            {
+              "text": "MEANINGFUL.",
+              "width": 513.046875
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "width": 1366,
+      "overflow": 0,
+      "slots": [
+        {
+          "id": "projects-heading",
+          "width": 636.828125,
+          "height": 131.53125,
+          "right": 698.296875,
+          "parentRight": 698.296875,
+          "phrases": [
+            {
+              "text": "WORK.",
+              "width": 636.828125
+            },
+            {
+              "text": "PROJECTS.",
+              "width": 636.828125
+            },
+            {
+              "text": "SOLUTIONS.",
+              "width": 636.828125
+            },
+            {
+              "text": "SYSTEMS.",
+              "width": 636.828125
+            }
+          ]
+        },
+        {
+          "id": "about-heading",
+          "width": 475.3125,
+          "height": 86.203125,
+          "right": 536.78125,
+          "parentRight": 669.65625,
+          "phrases": [
+            {
+              "text": "THE SYSTEMS.",
+              "width": 475.3125
+            },
+            {
+              "text": "THE CODE.",
+              "width": 475.3125
+            },
+            {
+              "text": "THE LOGIC.",
+              "width": 475.3125
+            },
+            {
+              "text": "THE PROCESS.",
+              "width": 475.3125
+            }
+          ]
+        },
+        {
+          "id": "skills-heading",
+          "width": 420.546875,
+          "height": 84.0626220703125,
+          "right": 482.015625,
+          "parentRight": 577.8125,
+          "phrases": [
+            {
+              "text": "THE TRADE.",
+              "width": 420.546875
+            },
+            {
+              "text": "THE STACK.",
+              "width": 420.546875
+            },
+            {
+              "text": "THE CRAFT.",
+              "width": 420.546875
+            },
+            {
+              "text": "THE SYSTEM.",
+              "width": 420.546875
+            }
+          ]
+        },
+        {
+          "id": "contact-heading",
+          "width": 684.34375,
+          "height": 143.8125,
+          "right": 745.8125,
+          "parentRight": 1304.53125,
+          "phrases": [
+            {
+              "text": "RELIABLE.",
+              "width": 684.34375
+            },
+            {
+              "text": "SCALABLE.",
+              "width": 684.34375
+            },
+            {
+              "text": "SECURE.",
+              "width": 684.34375
+            },
+            {
+              "text": "MEANINGFUL.",
+              "width": 684.34375
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "overflow": 0,
+      "slots": [
+        {
+          "id": "projects-heading",
+          "width": 673.171875,
+          "height": 138.640625,
+          "right": 737.96875,
+          "parentRight": 737.96875,
+          "phrases": [
+            {
+              "text": "WORK.",
+              "width": 673.171875
+            },
+            {
+              "text": "PROJECTS.",
+              "width": 673.171875
+            },
+            {
+              "text": "SOLUTIONS.",
+              "width": 673.171875
+            },
+            {
+              "text": "SYSTEMS.",
+              "width": 673.171875
+            }
+          ]
+        },
+        {
+          "id": "about-heading",
+          "width": 498.640625,
+          "height": 90.875,
+          "right": 573.4375,
+          "parentRight": 705.9375,
+          "phrases": [
+            {
+              "text": "THE SYSTEMS.",
+              "width": 498.640625
+            },
+            {
+              "text": "THE CODE.",
+              "width": 498.640625
+            },
+            {
+              "text": "THE LOGIC.",
+              "width": 498.640625
+            },
+            {
+              "text": "THE PROCESS.",
+              "width": 498.640625
+            }
+          ]
+        },
+        {
+          "id": "skills-heading",
+          "width": 440.796875,
+          "height": 88.640625,
+          "right": 505.59375,
+          "parentRight": 609.109375,
+          "phrases": [
+            {
+              "text": "THE TRADE.",
+              "width": 440.796875
+            },
+            {
+              "text": "THE STACK.",
+              "width": 440.796875
+            },
+            {
+              "text": "THE CRAFT.",
+              "width": 440.796875
+            },
+            {
+              "text": "THE SYSTEM.",
+              "width": 440.796875
+            }
+          ]
+        },
+        {
+          "id": "contact-heading",
+          "width": 725.21875,
+          "height": 151.609375,
+          "right": 790.015625,
+          "parentRight": 1375.203125,
+          "phrases": [
+            {
+              "text": "RELIABLE.",
+              "width": 725.21875
+            },
+            {
+              "text": "SCALABLE.",
+              "width": 725.21875
+            },
+            {
+              "text": "SECURE.",
+              "width": 725.21875
+            },
+            {
+              "text": "MEANINGFUL.",
+              "width": 725.21875
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "overflow": 0,
+      "slots": [
+        {
+          "id": "projects-heading",
+          "width": 777,
+          "height": 160.5,
+          "right": 983.390625,
+          "parentRight": 983.390625,
+          "phrases": [
+            {
+              "text": "WORK.",
+              "width": 777
+            },
+            {
+              "text": "PROJECTS.",
+              "width": 777
+            },
+            {
+              "text": "SOLUTIONS.",
+              "width": 777
+            },
+            {
+              "text": "SYSTEMS.",
+              "width": 777
+            }
+          ]
+        },
+        {
+          "id": "about-heading",
+          "width": 596.328125,
+          "height": 109.125,
+          "right": 812.71875,
+          "parentRight": 938.265625,
+          "phrases": [
+            {
+              "text": "THE SYSTEMS.",
+              "width": 596.328125
+            },
+            {
+              "text": "THE CODE.",
+              "width": 596.328125
+            },
+            {
+              "text": "THE LOGIC.",
+              "width": 596.328125
+            },
+            {
+              "text": "THE PROCESS.",
+              "width": 596.328125
+            }
+          ]
+        },
+        {
+          "id": "skills-heading",
+          "width": 522.53125,
+          "height": 104.859375,
+          "right": 728.921875,
+          "parentRight": 830.625,
+          "phrases": [
+            {
+              "text": "THE TRADE.",
+              "width": 522.53125
+            },
+            {
+              "text": "THE STACK.",
+              "width": 522.53125
+            },
+            {
+              "text": "THE CRAFT.",
+              "width": 522.53125
+            },
+            {
+              "text": "THE SYSTEM.",
+              "width": 522.53125
+            }
+          ]
+        },
+        {
+          "id": "contact-heading",
+          "width": 835.5,
+          "height": 175.5,
+          "right": 1041.890625,
+          "parentRight": 1713.609375,
+          "phrases": [
+            {
+              "text": "RELIABLE.",
+              "width": 835.5
+            },
+            {
+              "text": "SCALABLE.",
+              "width": 835.5
+            },
+            {
+              "text": "SECURE.",
+              "width": 835.5
+            },
+            {
+              "text": "MEANINGFUL.",
+              "width": 835.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "width": 2560,
+      "overflow": 0,
+      "slots": [
+        {
+          "id": "projects-heading",
+          "width": 777,
+          "height": 160.50003051757812,
+          "right": 1305,
+          "parentRight": 1305,
+          "phrases": [
+            {
+              "text": "WORK.",
+              "width": 777
+            },
+            {
+              "text": "PROJECTS.",
+              "width": 777
+            },
+            {
+              "text": "SOLUTIONS.",
+              "width": 777
+            },
+            {
+              "text": "SYSTEMS.",
+              "width": 777
+            }
+          ]
+        },
+        {
+          "id": "about-heading",
+          "width": 596.328125,
+          "height": 109.125,
+          "right": 1134.328125,
+          "parentRight": 1258.1875,
+          "phrases": [
+            {
+              "text": "THE SYSTEMS.",
+              "width": 596.328125
+            },
+            {
+              "text": "THE CODE.",
+              "width": 596.328125
+            },
+            {
+              "text": "THE LOGIC.",
+              "width": 596.328125
+            },
+            {
+              "text": "THE PROCESS.",
+              "width": 596.328125
+            }
+          ]
+        },
+        {
+          "id": "skills-heading",
+          "width": 522.53125,
+          "height": 104.859375,
+          "right": 1050.53125,
+          "parentRight": 1150.796875,
+          "phrases": [
+            {
+              "text": "THE TRADE.",
+              "width": 522.53125
+            },
+            {
+              "text": "THE STACK.",
+              "width": 522.53125
+            },
+            {
+              "text": "THE CRAFT.",
+              "width": 522.53125
+            },
+            {
+              "text": "THE SYSTEM.",
+              "width": 522.53125
+            }
+          ]
+        },
+        {
+          "id": "contact-heading",
+          "width": 835.5,
+          "height": 175.5,
+          "right": 1363.5,
+          "parentRight": 2032,
+          "phrases": [
+            {
+              "text": "RELIABLE.",
+              "width": 835.5
+            },
+            {
+              "text": "SCALABLE.",
+              "width": 835.5
+            },
+            {
+              "text": "SECURE.",
+              "width": 835.5
+            },
+            {
+              "text": "MEANINGFUL.",
+              "width": 835.5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "lifecycle": "Pause/resume, eight reentries, zero hidden timers, document visibility simulation passed",
+  "portrait": {
+    "rest": "none",
+    "hover": "matrix3d(0.999683, 0.000334052, -0.02519, 0, 0, 0.999912, 0.0132601, 0, 0.0251923, -0.0132559, 0.999595, 0, 5.77425, -2.27931, 0, 1)",
+    "reset": "none"
+  },
+  "selection": "rgb(185, 217, 255)"
+}

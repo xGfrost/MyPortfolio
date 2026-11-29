@@ -1,0 +1,12 @@
+[
+  {
+    "projectFrameIntervalsMs": {
+      "samples": 299,
+      "p50": 4.199999999999818,
+      "p95": 8.800000000000182,
+      "duration": 1602.7000000029802
+    },
+    "browser": "Chrome default graphics",
+    "viewport": "1366x768 DPR1"
+  }
+]
