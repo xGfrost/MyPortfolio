@@ -1,6 +1,16 @@
 # Muhammad Fadel Akbar — Backend Developer
 
+[![Graphify code graph](docs/architecture/graphify-badge.svg)](https://app.graphify.com/)
+
 A cinematic, single-page portfolio built with Next.js 14, React 18, TypeScript, Three.js 0.170, Framer Motion, Tailwind CSS, and ReUI Scrollspy.
+
+## Code Architecture and Knowledge Graph
+
+The Next.js App Router entry point in [`src/app/page.tsx`](src/app/page.tsx) composes the motion preferences provider, ambient background, header, cinematic hero, and portfolio sections. [`PortfolioSections`](src/components/portfolio/portfolio-sections.tsx) brings together the project showcase, interactive portrait, and technology matrix; shared motion components and settings live under [`src/components/motion`](src/components/motion).
+
+![Static map of the portfolio component relationships](docs/architecture/portfolio-graph.svg)
+
+This static map summarizes source relationships returned by Graphify MCP for the repository's indexed commit; it is an editorial diagram, not a live Graphify export or a runtime verification. Explore the current knowledge graph in the [Frost Development Graphify workspace](https://app.graphify.com/) (sign in, then select `xGfrost/MyPortfolio`).
 
 ## Run locally
 

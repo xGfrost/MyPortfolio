@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="630" viewBox="0 0 1120 630" role="img" aria-labelledby="title desc">
+  <title id="title">MyPortfolio component architecture</title>
+  <desc id="desc">The Next.js page composes the motion provider, ambient background, header, cinematic hero, and portfolio sections. Portfolio sections composes the project showcase, interactive portrait, and technology matrix.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#7BAF9F"/></marker>
+    <style>
+      .label{font:700 12px Arial,Helvetica,sans-serif;letter-spacing:1.8px;fill:#91D8C0}
+      .heading{font:700 24px Arial,Helvetica,sans-serif;fill:#F4F7F6}
+      .small{font:13px Arial,Helvetica,sans-serif;fill:#AAB9C0}
+      .name{font:700 18px Arial,Helvetica,sans-serif;fill:#F4F7F6}
+      .path{font:12px Consolas,monospace;fill:#AAB9C0}
+      .edge{fill:none;stroke:#7BAF9F;stroke-width:2;marker-end:url(#arrow)}
+      .node{fill:#202B35;stroke:#51646D;stroke-width:1.5}
+      .root{fill:#23382F;stroke:#91D8C0;stroke-width:2}
+    </style>
+  </defs>
+  <rect width="1120" height="630" rx="18" fill="#121A21"/>
+  <text x="50" y="49" class="label">MYPORTFOLIO / SOURCE RELATIONSHIPS</text>
+  <text x="50" y="85" class="heading">Code architecture</text>
+  <text x="50" y="111" class="small">A static view of component composition from Graphify MCP</text>
+
+  <path class="edge" d="M314 321H374V165H430"/>
+  <path class="edge" d="M314 321H374V259H430"/>
+  <path class="edge" d="M314 321H374V353H430"/>
+  <path class="edge" d="M314 321H374V447H430"/>
+  <path class="edge" d="M314 321H374V541H430"/>
+  <path class="edge" d="M680 541H733V401H780"/>
+  <path class="edge" d="M680 541H733V495H780"/>
+  <path class="edge" d="M680 541H780"/>
+
+  <rect class="root" x="50" y="274" width="264" height="94" rx="10"/>
+  <text x="70" y="312" class="name">Home page</text>
+  <text x="70" y="339" class="path">src/app/page.tsx</text>
+
+  <rect class="node" x="430" y="130" width="250" height="70" rx="10"/>
+  <text x="449" y="158" class="name">Motion preferences</text>
+  <text x="449" y="180" class="path">components/motion/</text>
+
+  <rect class="node" x="430" y="224" width="250" height="70" rx="10"/>
+  <text x="449" y="252" class="name">Ambient background</text>
+  <text x="449" y="274" class="path">ambient-background.tsx</text>
+
+  <rect class="node" x="430" y="318" width="250" height="70" rx="10"/>
+  <text x="449" y="346" class="name">Header</text>
+  <text x="449" y="368" class="path">header.tsx</text>
+
+  <rect class="node" x="430" y="412" width="250" height="70" rx="10"/>
+  <text x="449" y="440" class="name">Cinematic hero</text>
+  <text x="449" y="462" class="path">cinematic-hero.tsx</text>
+
+  <rect class="node" x="430" y="506" width="250" height="70" rx="10"/>
+  <text x="449" y="534" class="name">Portfolio sections</text>
+  <text x="449" y="556" class="path">portfolio-sections.tsx</text>
+
+  <rect class="node" x="780" y="366" width="290" height="70" rx="10"/>
+  <text x="799" y="394" class="name">Project showcase</text>
+  <text x="799" y="416" class="path">project-showcase.tsx</text>
+
+  <rect class="node" x="780" y="460" width="290" height="70" rx="10"/>
+  <text x="799" y="488" class="name">Interactive portrait</text>
+  <text x="799" y="510" class="path">interactive-portrait.tsx</text>
+
+  <rect class="node" x="780" y="554" width="290" height="60" rx="10"/>
+  <text x="799" y="580" class="name">Technology matrix</text>
+  <text x="799" y="600" class="path">technology-matrix.tsx</text>
+</svg>
