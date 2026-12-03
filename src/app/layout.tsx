@@ -4,6 +4,7 @@ import "./globals.css";
 import "./refinements.css";
 import "./motion-polish.css";
 import "./kinetic.css";
+import "./monolith.css";
 
 const inter = Inter_Tight({ subsets: ["latin"], variable: "--font-display", display: "swap" });
 const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-mono", display: "swap" });

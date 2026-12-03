@@ -134,7 +134,7 @@ export function mountRibbonScene({ track, stage, canvas, onFailure }: MountOptio
   // The mobile browser toolbar can make innerHeight differ from the svh stage.
   const readScroll = () => { target = clamp(-track.getBoundingClientRect().top / Math.max(1, track.offsetHeight - stage.clientHeight)); };
   const render = () => {
-    const rise = 1 - out(span(p, 0, .12)), run = mix(-50, 100, span(p, 0, .58));
+    const rise = 0, run = mix(0, 100, span(p, 0, .58));
     lineOne.style.transform = `translate3d(${run}vw,${rise * 34}vh,0)`;
     lineTwo.style.transform = `translate3d(${-run}vw,${rise * 34}vh,0)`;
     caption.style.opacity = String(1 - span(p, .52, .57));
